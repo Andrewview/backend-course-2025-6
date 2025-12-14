@@ -1,0 +1,77 @@
+{
+	"info": {
+		"_postman_id": "6470cc65-3342-43f3-983d-c3e15cdd94c9",
+		"name": "InventoryService",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50649644",
+		"_collection_link": "https://bbot8849-7124843.postman.co/workspace/%D0%91%D0%BE%D1%82-%D0%91%D0%BE%D1%82's-Workspace~be466f9b-995c-4445-8d66-6ddabd6cef0a/collection/50649644-6470cc65-3342-43f3-983d-c3e15cdd94c9?action=share&source=collection_link&creator=50649644"
+	},
+	"item": [
+		{
+			"name": "http://127.0.0.1:3000/register",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "id",
+							"value": "2",
+							"type": "text"
+						},
+						{
+							"key": "has_photo",
+							"value": "on",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{baseUrl}}/search",
+					"host": [
+						"{{baseUrl}}"
+					],
+					"path": [
+						"search"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://127.0.0.1:3000",
+			"type": "string"
+		}
+	]
+}
