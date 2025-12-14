@@ -72,7 +72,7 @@ app.use('/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 let inventory = [];
 let idCounter = 1;
 
-// ================== ЕНДПОІНТИ ЗА МЕТОДИЧКОЮ ==================
+// ================== ЕНДПОІНТИ  ==================
 
 /**
  * @swagger
@@ -233,8 +233,9 @@ app.get('/inventory/:id/photo', (req, res) => {
   const item = inventory.find(i => i.id === Number(req.params.id));
   if (!item || !item.photo) return res.sendStatus(404);
 
-  res.setHeader('Content-Type', 'image/jpeg');
-  res.sendFile(path.join(options.cache, item.photo));
+  res.sendFile(item.photo, { root: options.cache }, (err) => {
+    if (err) res.sendStatus(404);
+  });
 });
 
 /**
